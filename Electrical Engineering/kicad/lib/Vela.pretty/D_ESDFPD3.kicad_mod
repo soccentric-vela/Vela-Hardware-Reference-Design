@@ -1,0 +1,102 @@
+(footprint "D_ESDFPD3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "4fb9d7d7-02fd-47b7-bd68-77147e475184")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "D_ESDFPD3"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b0e29d70-e8f6-442f-9b56-f186587757f6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d82d22e6-debc-4bd3-926f-99e831a83a00")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7fae6f59-bfd1-4010-b286-278f61809a7f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.1 -0.75)
+		(end 1.1 0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "7a8f2b3f-5a26-4877-b3b7-7aa041f8a95a")
+	)
+	(fp_rect
+		(start -1.35 -1)
+		(end 1.35 1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c328575b-d18a-4365-83fd-7335f3e6fc30")
+	)
+	(fp_rect
+		(start -1.1 -0.75)
+		(end 1.1 0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8bd151d7-a3f1-499b-bc1b-ff218e746c66")
+	)
+	(pad "2" smd rect
+		(at 0.66 0)
+		(size 0.77 0.675)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "7c5f184a-f948-4949-8e11-5fc26bc16594")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Vela.3dshapes/D_ESDFPD3.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

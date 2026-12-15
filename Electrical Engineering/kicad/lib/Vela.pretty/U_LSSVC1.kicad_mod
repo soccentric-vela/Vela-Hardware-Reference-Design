@@ -1,0 +1,116 @@
+(footprint "U_LSSVC1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "d2dc5e3c-2784-4203-b998-19d0c3f83090")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "U_LSSVC1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5538d4da-c0d9-4e8e-ad71-d02e635d882c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "abe8d6bc-fa36-4d0f-b278-922cbef20470")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "611100a2-0a74-4a80-927b-b5c919dd49fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.5 -1)
+		(end 1.5 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a892ab66-cc43-47b9-ae36-379495a3ded7")
+	)
+	(fp_rect
+		(start -1.75 -1.25)
+		(end 1.75 1.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e4dbe148-45e2-4de7-ad7c-e3820980d649")
+	)
+	(fp_rect
+		(start -1.5 -1)
+		(end 1.5 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "58babfe8-7fc7-47d9-89f3-88a5dbb1fe76")
+	)
+	(pad "1" smd rect
+		(at -0.75 -0.5)
+		(size 0.14 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "02dec9da-300c-4274-84b7-db472c2f5c03")
+	)
+	(pad "3" smd rect
+		(at -0.15 -0.5)
+		(size 0.14 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "aaa4ff81-74fd-45ff-9bff-471823d4ab10")
+	)
+	(pad "4" smd rect
+		(at 0.149999 -0.5)
+		(size 0.14 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c63b1678-e5b7-41a1-b55a-62824070ac7c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Vela.3dshapes/U_LSSVC1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

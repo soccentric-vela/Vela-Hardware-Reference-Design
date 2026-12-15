@@ -1,0 +1,116 @@
+(footprint "U_CAMPWR1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "9c4752a2-ed03-491f-bd3f-18cf79d13a82")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "U_CAMPWR1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "38ca27e0-404b-46b6-8164-73ab92875074")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0f98fb86-f92d-43ea-9dde-7fa2d7c13e13")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2adbd778-7d88-48a8-a932-b78c485fa627")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.45 -0.8)
+		(end 1.45 0.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "61e79bce-c428-430f-987f-96a42e89ddd2")
+	)
+	(fp_rect
+		(start -1.7 -1.05)
+		(end 1.7 1.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1db60c7b-de04-4d17-a70b-6c0a09255115")
+	)
+	(fp_rect
+		(start -1.45 -0.8)
+		(end 1.45 0.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "adb3cf23-8a73-4616-b5a8-3de04ed9c09f")
+	)
+	(pad "1" smd rect
+		(at -0.566666 -0.3)
+		(size 0.255 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ad0743fc-dcb7-41ce-81f3-41cef0a0201f")
+	)
+	(pad "2" smd rect
+		(at 0 -0.3)
+		(size 0.255 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "213100b1-f2eb-4efe-9eb2-28923d64b9c8")
+	)
+	(pad "6" smd rect
+		(at 0.566666 0.3)
+		(size 0.255 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "295fee10-2105-488b-a706-25b82dab3b89")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Vela.3dshapes/U_CAMPWR1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

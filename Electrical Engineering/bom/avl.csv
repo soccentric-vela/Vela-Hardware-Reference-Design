@@ -1,0 +1,134 @@
+MPN,Manufacturer,Alt MPN,Description
+3001,Keystone,,CR1220 RTC battery holder
+GRM155R71E104KE14D,Murata,,100nF 25V decoupling
+GA343QR7GD102KW01L,Murata,,"CAN shield to chassis Y-cap 1 nF 2 kV,PoE Y-cap 1 nF 2 kV"
+GRM32ER61E107KE12L,Murata,,PoE 12 V bulk
+GRM155R71E103KA01D,Murata,,10nF 25V decoupling
+GRM188R71C105KA12D,Murata,,1uF 16V decoupling
+GRM32ER71E476KA12L,Murata,,47uF 25V decoupling
+GRM155R71C104KA88D,Murata,,"10uF 16V decoupling,10uF 50V decoupling"
+GRM31CR61C226KE15L,Murata,,22uF 16V decoupling
+6TPF330M9L,Murata,,"5G bulk polymer 330 uF,5G second bulk 330 uF"
+GRM1555C1H220JA01D,Murata,,22pF 50V decoupling
+SMBJ36A,Littelfuse,,36 V bidirectional TVS
+GBU4M,Diodes Inc,,PoE data-pair bridge
+SMAJ58A,Littelfuse,,PoE input TVS
+BAT54,Nexperia,,RTC backup OR diode
+TPD1E10B06DPYR,Texas Instruments,,Button ESD PHONE_ON_N
+TPD4EUSB30DQAR,Texas Instruments,,USB3 SS ESD array 1
+TPD4E05U06DQAR,Texas Instruments,,USB2/CC ESD array 1
+PESD5V0S1UL,Nexperia,,FPD0 coax ESD
+ESD0P2RF-02LRH,Infineon,,RF ESD on GNSS antenna
+0451008.MRL,Littelfuse,,8 A fast input fuse
+BLM15PX121SN1,Murata,,microSD VDD ferrite
+PEM-SO-M3-5,PEM,,Plated M3 mounting hole H1
+RAPC722X,Switchcraft,,9-36 V DC locking barrel 2.5 mm
+USB4105-GF-A,GCT,,USB-C PD sink 20 V/3 A
+7499151120,Wurth Elektronik,,2.5GBASE-T RJ45 magjack 802.3bt-ready
+2199230-4,TE Connectivity,,"M.2 M-key socket, NVMe PCIe Gen3 x2"
+692122030100,Wurth Elektronik,,Dual stacked USB-A 3.2 Gen1
+685119134923,Wurth Elektronik,,HDMI-A output
+FH12-22S-0.5SH(55),Hirose,,22-pin CSI-2 FPC 0
+HFM-QUAD-Z,Rosenberger,,Quad mini-FAKRA FPD-Link III input with PoC
+"MC 1,5/4-G-3,5",Phoenix Contact,,Isolated CAN-FD 4-pin pluggable terminal
+132134,Amphenol RF,,GNSS SMA edge jack
+2199230-3,TE Connectivity,,M.2 B-key 5G socket (USB 3.2 Gen1)
+SIM-DUAL-NANO,Amphenol,,Dual stacked nano-SIM push-push
+U.FL-R-SMT-1(10),Hirose,,Wi-Fi/BT U.FL ANT_2G_5G_CH0
+FH12-8S-0.5SH(55),Hirose,,Mic-board FPC 8-pin 0.5 mm
+S2B-PH-SM4-TB,JST,,Speaker 2-pin JST-PH
+47053-1000,Molex,,4-pin PWM fan header 12 V
+TSW-120-07-G-D,Samtec,,2x20 expansion header internal
+104031-0811,Molex,,microSD push-push
+TLP3407SRH,Toshiba,,PhotoMOS CAN termination switch
+XAL1010-103MEC,Coilcraft,,LM5177 10 uH inductor Isat >= 14 A
+XAL5030-222MEC,Coilcraft,,VBATT buck inductor
+XAL7070-222MEC,Coilcraft,,+5V buck inductor
+Vela-POC-FILTER,Wurth Elektronik,,PoC filter inductor block (3 per port)
+APT1608SGC,Kingbright,,Power good LED
+APT1608QBC,Kingbright,,5G/network LED
+APT1608SRCPRV,Kingbright,,Error LED
+BSC070N10NS5,Infineon,,OR-ing MOSFET OR1
+CSD87503Q3E,Texas Instruments,,USB-PD sink back-to-back FET
+2N7002BK,Nexperia,,PHONE_ON_N open-drain driver
+WSL2512R0100FEA,Vishay,,LM5069 6 A current-sense shunt
+RC0402FR-07100KL,Yageo,,100k 1% resistor
+RC0402FR-074K99L,Yageo,,4.99k 1% resistor
+RC0402FR-0710KL,Yageo,,10k 1% resistor
+RC0402FR-07140KL,Yageo,,140k 1% resistor
+RC0402FR-0753K6L,Yageo,,53.6k 1% resistor
+RC0402FR-0745K3L,Yageo,,45.3k 1% resistor
+RC0402FR-0740K2L,Yageo,,40.2k 1% resistor
+RC0402FR-0720KL,Yageo,,20k 1% resistor
+RC0402FR-078K25L,Yageo,,8.25k 1% resistor
+RC0402FR-076K65L,Yageo,,6.65k 1% resistor
+RC0402FR-071KL,Yageo,,1k 1% resistor
+RC0402JR-070RL,Yageo,,0R 1% resistor
+RC0402FR-07100RL,Yageo,,100R 1% resistor
+RC0402FR-0747KL,Yageo,,47k 1% resistor
+RC0402FR-0733KL,Yageo,,33k 1% resistor
+RC0402FR-077K68L,Yageo,,7.68k 1% resistor
+RC1206JR-07120RL,Vishay,,CAN 120 ohm termination 0.5 W
+PTS645VL58-2 LFS,C&K,,R/A tactile switch PHONE_ON_N
+750318722,Wurth Elektronik,,"PoE forward transformer 12 V/4 A, 1500 V"
+TestPoint,SoCcentric,,Test point +12V
+LM74700QDBVRQ1,Texas Instruments,,LM74700 ideal diode controller OR1
+LM5069MM-2/NOPB,Texas Instruments,,"Hot-swap / eFuse controller, OVP 40.5 V, ILIM 6 A"
+TLV3011AIDBVR,Texas Instruments,,VSYS low-line comparator 18 V
+TPS25750DRJKR,Texas Instruments,,USB-PD sink controller
+TPS23730RMTR,Texas Instruments,,802.3bt Type 3 PD + active-clamp forward controller
+LM5177RHFR,Texas Instruments,,4-switch buck-boost controller VSYS -> +12V 8 A
+TPS56637RPAR,Texas Instruments,,6 A synchronous buck VBATT
+LM61495RPHR,Texas Instruments,,+5V sync buck from +12V
+TPS62827DMQR,Texas Instruments,,+1V8 buck from +3V3
+TPS62088YFPR,Texas Instruments,,+1V2 buck from +3V3
+TLV75533PDBVR,Texas Instruments,,+3V3_SVC service LDO
+TPS3430WDRCR,Texas Instruments,,Window watchdog (DNP)
+TURBOX-C6490-IND,Thundercomm,,"TurboX C6490 industrial SoM (QCS6490), LGA solder-down"
+SN74LVC1G14DCKR,Texas Instruments,,EDL button Schmitt inverter to FORCED_USB_BOOT
+SN74LVC1G07DCKR,Texas Instruments,,FORCED_USB_BOOT open-drain SVC_SEL# buffer
+PI7C9X3G606GP,Diodes Inc,,PCIe Gen3 packet switch x2 up / x2 NVMe + x1 i226
+i226-IT,Intel,,2.5GbE controller
+W25Q16JVSNIQ,Winbond,,i226 NVM 16 Mbit
+USB5744/2G,Microchip,,4-port USB 3.2 Gen1 hub
+SN74LVC1G08DCKR,Texas Instruments,,HUB_RST# = HUB_EN AND SVC_SEL#
+TS3USB221ARSER,Texas Instruments,,USB 2.0 HS switch hub / service
+TPS2553DBVR,Texas Instruments,,USB-A1 1 A VBUS switch
+TUSB321AIRWBR,Texas Instruments,,USB-C source CC controller
+HD3SS3212RKSR,Texas Instruments,,USB-C SS orientation mux
+USB2422T/MJ,Microchip,,2-port USB 2.0 service hub
+FT4232HQ-REEL,FTDI,,Quad UART/MPSSE bridge
+93LC56BT-I/OT,Microchip,,FT4232H service EEPROM
+SN74AXC4T774RSVR,Texas Instruments,,Service UART level translator 1
+LT9611UXC,Lontium,,DSI-to-HDMI bridge
+TPD12S016PWR,Texas Instruments,,HDMI out ESD + 5 V limit
+TC358743XBG,Toshiba,,HDMI-in to CSI-2 bridge on CSIPHY4
+TPD12S521DBTR,Texas Instruments,,HDMI in ESD
+Vela-CAMIF,SoCcentric,,CSI0 camera interface block
+TCA9406DCUR,Texas Instruments,,CSI0 CCI I2C translator
+SN74AXC2T45DCTR,Texas Instruments,,CSI0 camera GPIO translator
+PI3WVR648GEEX,Diodes Inc,,D-PHY 2:1 switch on CSIPHY2
+DS90UB960WRTDRQ1,Texas Instruments,,Quad FPD-Link III deserializer
+MAX20087ATPA/V+,Analog Devices,,Quad PoC protector 0.3 A/port
+MCP2518FDT-E/QBB,Microchip,,CAN-FD controller on QUP SPI1
+ISO1044BDWVR,Texas Instruments,,Isolated CAN-FD transceiver
+UCC12050DVER,Texas Instruments,,Isolated 5 V DC/DC for CAN bus side
+ESD2CAN24DBZR,Texas Instruments,,CAN bus ESD
+MAX-M10S-00B,u-blox,,GNSS receiver with PPS
+MAX4995AAUT,Analog Devices,,GNSS antenna bias current limiter
+ISM330DHCXTR,STMicroelectronics,,6-axis IMU on QUP SPI0
+SLB9672VU20FW1611XTMA1,Infineon,,SPI TPM 2.0
+TPD4E02B04DQAR,Texas Instruments,,SIM1 ESD
+MAX98360AENL+,Analog Devices,,I2S class-D mono 3.2 W amplifier
+TCA6416ARTWR,Texas Instruments,,16-bit I2C GPIO expander 0x20
+EMC2301-1-ACZL-TR,Microchip,,PWM fan controller 0x2F
+TMP1075DGKR,Texas Instruments,,Board temperature sensor 1
+24AA025E48T-I/OT,Microchip,,Board-ID EEPROM 0x50
+SN74AXC8T245PWR,Texas Instruments,,SoM TLMM to 3.3 V GPIO translator
+LSF0102DCUR,Texas Instruments,,J_EXP I2C translator
+9774025151R,Wurth Elektronik,,M.2 M-key standoff 2242
+ABM8-25.000MHZ,Abracon,,PCIe switch reference crystal
+ABM8-24.000MHZ,Abracon,,USB2422 24 MHz crystal
+ABM8-12.000MHZ,Abracon,,FT4232H 12 MHz crystal
+ABM8-27.000MHZ,Abracon,,TC358743 27 MHz crystal
+ABM8-40.000MHZ,Abracon,,MCP2518FD 40 MHz crystal

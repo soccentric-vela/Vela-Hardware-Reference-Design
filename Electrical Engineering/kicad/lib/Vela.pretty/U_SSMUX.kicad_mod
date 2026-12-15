@@ -1,0 +1,116 @@
+(footprint "U_SSMUX"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "4f0675ff-a1f7-4ad7-8360-113a6337334a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "U_SSMUX"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b4bb9146-320d-4a13-a745-79b40e8accae")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "430cbaca-db0d-4197-bfea-3baa9ffca2d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0c849226-3f43-4896-9a77-59ee4ecf0b2d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.5 -1.75)
+		(end 4.5 1.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "6f109f64-b53d-4360-9785-4092da4abc74")
+	)
+	(fp_rect
+		(start -4.75 -2)
+		(end 4.75 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ec3c8aaa-260c-4b86-a959-120ebf44c377")
+	)
+	(fp_rect
+		(start -4.5 -1.75)
+		(end 4.5 1.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0d4b96df-e8e6-4401-9574-bfc4bb6d0eec")
+	)
+	(pad "1" smd rect
+		(at -3.12 -1.25)
+		(size 0.6 1.125)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d79a3b94-199e-4750-986d-5e385dda06bb")
+	)
+	(pad "2" smd rect
+		(at -1.56 -1.25)
+		(size 0.6 1.125)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "383b48d3-046a-427a-94b6-9614cd915643")
+	)
+	(pad "4" smd rect
+		(at 1.559999 -1.25)
+		(size 0.6 1.125)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a36100e2-2180-4a89-b0db-0a5a45b4cd83")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Vela.3dshapes/U_SSMUX.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

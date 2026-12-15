@@ -1,0 +1,20 @@
+part,qty,material_or_mpn,finish,model_label
+base-u,1,6063-T5 extrusion + CNC,"Type II anodise black, masked bonding faces",BaseU
+lid,1,ADC12 die-cast / 6063 CNC prototype,"Type II anodise black, thermal pads masked",Lid
+front-plate,1,2.0 mm 5052 laser + CNC,"black anodise, laser legends",FrontPlate
+rear-plate,1,2.0 mm 5052 laser + CNC,"black anodise, laser legends",RearPlate
+light-guides,4,Clear PC peg Ø3.0,press fit Ø3.1,LightGuides
+button-pushers,3,PC/ABS,"black, 0.30 mm radial gap",ButtonPushers
+mic-board,1,"FR-4 76 x 8 x 1.0 mm, 4x SPH0641LU4H-1",PCB + acoustic gasket,MicBoard
+fan-cartridge,1,1.5 mm Al shroud + 40x40x10 12 V fan (kit),black,FanCartridge
+gap-pad-som,1,Bergquist TGP 6000 1.0 mm,40 x 32 mm,Purchased
+gap-pad-nvme,1,Bergquist TGP 3000 1.5 mm,20 x 60 mm,Purchased
+gap-pad-5g,1,Bergquist TGP 3000 1.5 mm,26 x 36 mm (FULL),Purchased
+epdm-gasket,3,Conductive EPDM 1.0 mm die-cut + cord,plate joints + lid groove,Purchased
+sma-bulkhead,4,SMA-F bulkhead + U.FL pigtail,stainless,Purchased
+rpsma-bulkhead,2,RP-SMA-F bulkhead + U.FL pigtail,stainless,Purchased
+screw-board,6,M3 x 8 ISO 7380 A2 Torx T10,stainless,Purchased
+screw-plate,8,M3 x 10 ISO 7380 A2 Torx T10,stainless,Purchased
+screw-lid,8,M3 x 10 ISO 7380 A2 Torx T10,stainless,Purchased
+screw-mic,2,M2 x 5 ISO 7380 A2,stainless,Purchased
+rating-label,2,Brady B-423 / 3M 7871 UL 969,polyester,Purchased

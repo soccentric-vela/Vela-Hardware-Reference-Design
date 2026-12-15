@@ -1,0 +1,116 @@
+(footprint "U_CAMI2C2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "5c6b4521-2c38-42ec-8fb8-5f5486afbc89")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "U_CAMI2C2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a761fd31-d62a-4311-802d-21a899b01a4d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae8289b2-1878-418e-b6d8-93c815ff6879")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a5c21314-870a-4500-85a6-090a82ae64c4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.5 -1)
+		(end 1.5 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "def5d43a-2ce8-4e52-a1ac-b915fe4f45c8")
+	)
+	(fp_rect
+		(start -1.75 -1.25)
+		(end 1.75 1.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e2e1ddc0-65b0-4f96-8509-bdf735d8856d")
+	)
+	(fp_rect
+		(start -1.5 -1)
+		(end 1.5 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e7aa5a80-9f8a-4e60-b156-dff1ba6418b1")
+	)
+	(pad "1" smd rect
+		(at -0.675 -0.5)
+		(size 0.2025 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ab673ddb-7530-4df9-82fa-fe3067dc067b")
+	)
+	(pad "2" smd rect
+		(at -0.225 -0.5)
+		(size 0.2025 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "08cdd802-72c6-49c2-956c-e9ecad851abf")
+	)
+	(pad "7" smd rect
+		(at 0.224999 0.5)
+		(size 0.2025 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "a5c2ebce-85d9-4f8c-9eb5-38a55496099d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Vela.3dshapes/U_CAMI2C2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

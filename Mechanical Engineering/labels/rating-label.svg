@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="54mm" viewBox="0 0 120 54">
+<rect width="120" height="54" fill="white" stroke="black" stroke-width="0.2"/>
+<text x="3" y="5" font-family="sans-serif" font-size="2.2" font-weight="bold">Vela rev-A rating label (UL 969)</text>
+<text x="3" y="10.0" font-family="sans-serif" font-size="1.5">Vela rev-A</text>
+<text x="3" y="14.5" font-family="sans-serif" font-size="1.5">9-36 V DC 6 A max, 90 W max</text>
+<text x="3" y="19.0" font-family="sans-serif" font-size="1.5">PoE IEEE 802.3bt Type 3 Class 6</text>
+<text x="3" y="23.5" font-family="sans-serif" font-size="1.5">USB-PD 20 V 3 A</text>
+<text x="3" y="28.0" font-family="sans-serif" font-size="1.5">IP40 with ports mated or capped</text>
+<text x="3" y="32.5" font-family="sans-serif" font-size="1.5">-20..+25 C fanless full load; -20..+40 C with cap or fan kit</text>
+<text x="3" y="37.0" font-family="sans-serif" font-size="1.5">Model / Serial QR   SoCcentric  <<CONTACT>></text>
+<text x="3" y="41.5" font-family="sans-serif" font-size="1.5">CE, UKCA, FCC, ISED, WEEE, RoHS 3</text>
+</svg>

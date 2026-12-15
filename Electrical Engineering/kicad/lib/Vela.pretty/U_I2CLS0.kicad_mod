@@ -1,0 +1,123 @@
+(footprint "U_I2CLS0"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "013f8a49-9d3f-48d5-b400-331ebfc61bd5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "U_I2CLS0"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ada9d080-a604-4f4b-b6e2-358784323fe5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "49e0cc65-21ec-4147-9d0c-fab8de1aa1b4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8f01fb97-fddc-444a-b2f7-f229c5e2846d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.5 -1)
+		(end 1.5 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ef4ce0f2-1d7b-4227-a41f-59de3763fa36")
+	)
+	(fp_rect
+		(start -1.75 -1.25)
+		(end 1.75 1.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9e5e8b07-6183-4118-87ca-4c478f81fee6")
+	)
+	(fp_rect
+		(start -1.5 -1)
+		(end 1.5 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1650e3b9-d504-4b5c-9122-01c39da9fe97")
+	)
+	(pad "1" smd rect
+		(at -0.675 -0.5)
+		(size 0.2025 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "baa19085-d456-4434-9d6f-a39eb5629d8a")
+	)
+	(pad "2" smd rect
+		(at -0.225 -0.5)
+		(size 0.2025 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "9aa807bd-361a-4de8-a488-10e7940f4b08")
+	)
+	(pad "7" smd rect
+		(at 0.224999 0.5)
+		(size 0.2025 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2ce1e57c-356a-4421-a77f-006c9bf92e1c")
+	)
+	(pad "8" smd rect
+		(at 0.675 0.5)
+		(size 0.2025 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "fb883571-c693-4016-8d20-97cdb9d55285")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Vela.3dshapes/U_I2CLS0.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

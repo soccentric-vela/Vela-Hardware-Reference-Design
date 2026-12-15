@@ -1,0 +1,186 @@
+(footprint "J_HDMI_OUT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "44b42520-c798-47f3-ae8f-4f94019bbc3d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "J_HDMI_OUT"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "af0dcf65-a651-4cd8-a8ea-571ccf4e6d6a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e22806a1-60f6-4728-9a24-a87b9b29a8c9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cfb6e635-1d82-4792-a691-0dfa0f957d42")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -7.5 -5.5)
+		(end 7.5 5.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "3579e1a1-d0fc-4886-9085-7b9d45896680")
+	)
+	(fp_rect
+		(start -7.75 -5.9)
+		(end 7.75 5.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "020b119e-d187-4f94-83f0-bfe4da206f19")
+	)
+	(fp_rect
+		(start -7.5 -5.5)
+		(end 7.5 5.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "563e3e15-a188-4833-bbc3-c131029fd381")
+	)
+	(pad "1" smd rect
+		(at -6.21 -1.9)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d3a0a412-1cae-4015-9e87-d99a5e69794f")
+	)
+	(pad "3" smd rect
+		(at -3.45 -1.9)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c07e8721-21ab-42fa-b5a3-57d3f139a89c")
+	)
+	(pad "4" smd rect
+		(at -2.07 -1.9)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "ebde2dfd-2a77-4605-97a0-aa885f84893b")
+	)
+	(pad "6" smd rect
+		(at 0.689999 -1.9)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2f4f5ac5-93b8-41b3-a04b-d2cc80308d5e")
+	)
+	(pad "7" smd rect
+		(at 2.07 -1.9)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "427c99df-c53f-4cca-a18b-dc41f57da42b")
+	)
+	(pad "9" smd rect
+		(at 4.83 -1.9)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d620483d-7a69-4702-8fc3-743819354a38")
+	)
+	(pad "10" smd rect
+		(at 6.21 -1.9)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "9fbed074-14b7-44e3-9ed4-39de5847e514")
+	)
+	(pad "12" smd rect
+		(at -4.14 5.2)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "5549f37a-9db2-4f50-afc0-d184625bae85")
+	)
+	(pad "13" smd rect
+		(at -2.76 5.2)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "fadd82fb-b186-476b-83f1-5a693224ff56")
+	)
+	(pad "15" smd rect
+		(at 0 5.2)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "6df824e1-c8d3-4c01-9bb4-892e763d3186")
+	)
+	(pad "16" smd rect
+		(at 1.38 5.2)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "e8371a7f-32b2-409a-9926-16b2ec63d5a1")
+	)
+	(pad "18" smd rect
+		(at 4.139999 5.2)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "48f727bd-e0e0-4c58-af29-25f5b78351f9")
+	)
+	(pad "19" smd rect
+		(at 5.52 5.2)
+		(size 0.55 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b10744e2-5666-492d-9086-d546e037a0ba")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Vela.3dshapes/J_HDMI_OUT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

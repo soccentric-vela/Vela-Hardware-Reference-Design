@@ -1,0 +1,90 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T21:09:18",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001",
+            "violations": []
+        },
+        {
+            "path": "/8.1  Power_Input/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/d4da0e67-01b3-5d90-8c0b-19bf63c63656",
+            "violations": []
+        },
+        {
+            "path": "/8.2  Power_Rails/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/431e35bc-6d47-5c86-9e09-9ec79bc8832b",
+            "violations": []
+        },
+        {
+            "path": "/8.3  SoM/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/421e2b40-ae10-57c4-b3d2-0e871cef4d88",
+            "violations": []
+        },
+        {
+            "path": "/8.4  PCIe_Ethernet/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/4b794ff1-25eb-5706-9ecc-8e7b88c5a772",
+            "violations": []
+        },
+        {
+            "path": "/8.5  USB/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/47e9b8c4-0aca-5c0e-ba8e-252c6908edea",
+            "violations": []
+        },
+        {
+            "path": "/8.6  Display/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/24be7210-df1e-5ae5-88e8-f6b1f53157b9",
+            "violations": []
+        },
+        {
+            "path": "/8.7  Camera/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/f1c4463d-89c1-5243-b840-a9c6bdac27a9",
+            "violations": []
+        },
+        {
+            "path": "/8.8  Comms_Sensors/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/f29c8292-0a48-5c65-ade2-9570137d40f6",
+            "violations": []
+        },
+        {
+            "path": "/8.9  Wireless/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/090ec6d7-6b78-524c-b62b-7494ee6d5a5f",
+            "violations": []
+        },
+        {
+            "path": "/8.10  Audio/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/53b71d4e-def0-5e30-b79f-0ccc36430078",
+            "violations": []
+        },
+        {
+            "path": "/8.11  Board_IO/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/45b2a324-2cec-5af7-ae31-b88844129149",
+            "violations": []
+        }
+    ],
+    "source": "Vela.kicad_sch"
+}

@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 1191] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 842 >>
+stream
+BT /F1 9 Tf 30 810 Td
+(Vela rev-A enclosure assembly instructions) Tj
+0 -12 Td
+(1. Fit 6 antenna bulkheads and U.FL pigtails into BaseU side walls.) Tj
+0 -12 Td
+(2. Place BaseU on ESD mat; apply 1.0 mm EPDM gaskets to both end faces.) Tj
+0 -12 Td
+(3. Lower assembled Vela PCB onto H1-H6 PEM SO-M3-5 standoffs; 6x M3x8 at 0.6 N m.) Tj
+0 -12 Td
+(4. Fit front/rear plates with 4x M3x10 each at 0.6 N m; fit plugs/pushers/light guides.) Tj
+0 -12 Td
+(5. Apply SoM 1.0 mm pad \(40x32\), NVMe/5G/DES/HDIN/PSW 1.5 mm pads.) Tj
+0 -12 Td
+(6. Place mic board on lid bosses with acoustic gasket; 2x M2x5.) Tj
+0 -12 Td
+(7. Lower lid; 8x M3x10 at 0.8 N m cross pattern; fit rating labels.) Tj
+0 -12 Td
+(8. Optional: clip FanCartridge to lid fins and connect to J_FAN.) Tj
+0 -12 Td
+(General tolerance ISO 2768-mK; anodise 10-15 um; bond faces masked.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000001135 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1205
+%%EOF

@@ -1,0 +1,18 @@
+Vela rev-A openings report
+J_FPD front x=26.0 cutout=30.6x14.6 rule=through
+J_SVC front x=50.0 cutout=12.95x7.1 rule=overmould
+J_SD front x=66.0 cutout=14.6x2.5 rule=body
+J_SIM front x=84.0 cutout=15.6x3.6 rule=body
+SW_PWR front x=97.0 cutout=6.6x4.1 rule=body
+SW_RST front x=106.0 cutout=6.6x4.1 rule=body
+SW_EDL front x=115.0 cutout=6.6x4.1 rule=body
+J_GNSS front x=144.0 cutout=7.1x7.1 rule=through
+J_DCIN rear x=15.0 cutout=9.6x11.6 rule=body
+J_PD rear x=29.0 cutout=12.95x7.1 rule=overmould
+J_ETH rear x=46.0 cutout=16.6x14.1 rule=through
+J_USBA rear x=66.0 cutout=15.1x16.2 rule=through
+J_HDMI_OUT rear x=87.0 cutout=15.6x6.6 rule=body
+J_HDMI_IN rear x=109.5 cutout=15.6x6.6 rule=body
+J_USBC rear x=127.5 cutout=12.95x7.1 rule=overmould
+J_CAN rear x=143.5 cutout=15.8x10.1 rule=plug
+RESULT: 16 openings, 0 NOT VERIFIED connectors

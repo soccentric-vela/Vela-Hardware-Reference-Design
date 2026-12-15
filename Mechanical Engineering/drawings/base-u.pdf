@@ -1,0 +1,45 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 1191] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 524 >>
+stream
+BT /F1 9 Tf 30 810 Td
+(Vela rev-A enclosure - base-u) Tj
+0 -12 Td
+(BaseU - 6063-T5 extrusion, CNC; black anodise, bonding faces masked) Tj
+0 -12 Td
+(Envelope 176.0 x 132.0 x 29.6 mm \(X x Y x Z\), wall 5.0, base 3.0) Tj
+0 -12 Td
+(PEM SO-M3-5 standoffs at H1-H6 \(6x\), top Z=0.00 +/-0.05) Tj
+0 -12 Td
+(Side-wall antenna holes: 4x SMA + 2x RP-SMA at YAML antennas positions) Tj
+0 -12 Td
+(VESA 75 M4 holes in base; 4x M3 plate screw ports each end face) Tj
+0 -12 Td
+(General tolerance ISO 2768-mK; edge break 0.3-0.5 mm) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000000817 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+887
+%%EOF

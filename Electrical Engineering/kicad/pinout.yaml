@@ -1,0 +1,3421 @@
+product: Vela
+revision: rev-A
+generated: '2026-12-10'
+connectors:
+  J_DCIN:
+    ref: J1
+    description: 9-36 V DC locking barrel 2.5 mm
+    mpn: RAPC722X
+    footprint: Vela:J_DCIN
+    pins:
+    - pin: '1'
+      net: VIN_RAW
+      mpn: RAPC722X
+      footprint: Vela:J_DCIN
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: FE
+      mpn: RAPC722X
+      footprint: Vela:J_DCIN
+      variant: ALL
+      dnp: false
+  J_PD:
+    ref: J2
+    description: USB-C PD sink 20 V/3 A
+    mpn: USB4105-GF-A
+    footprint: Vela:J_PD
+    pins:
+    - pin: '1'
+      net: PD_VBUS
+      mpn: USB4105-GF-A
+      footprint: Vela:J_PD
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: PD_CC1
+      mpn: USB4105-GF-A
+      footprint: Vela:J_PD
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: PD_CC2
+      mpn: USB4105-GF-A
+      footprint: Vela:J_PD
+      variant: FULL
+      dnp: false
+  J_ETH:
+    ref: J3
+    description: 2.5GBASE-T RJ45 magjack 802.3bt-ready
+    mpn: '7499151120'
+    footprint: Vela:J_ETH
+    pins:
+    - pin: '1'
+      net: ETH_MDI0_P
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: ETH_MDI0_N
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: ETH_MDI1_P
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: ETH_MDI1_N
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: ETH_MDI2_P
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: ETH_MDI2_N
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: ETH_MDI3_P
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: ETH_MDI3_N
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: ETH_PAIR_A_P
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: ETH_PAIR_A_N
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: ETH_PAIR_B_P
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: ETH_PAIR_B_N
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: FE
+      mpn: '7499151120'
+      footprint: Vela:J_ETH
+      variant: ALL
+      dnp: false
+  J_USBA:
+    ref: J5
+    description: Dual stacked USB-A 3.2 Gen1
+    mpn: '692122030100'
+    footprint: Vela:J_USBA
+    pins:
+    - pin: '1'
+      net: USBA1_DP
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: USBA1_DM
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: USBA1_SSRX_P
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: USBA1_SSRX_N
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: USBA1_SSTX_P
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: USBA1_SSTX_N
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: USBA2_DP
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: USBA2_DM
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: USBA2_SSRX_P
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: USBA2_SSRX_N
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: USBA2_SSTX_P
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: USBA2_SSTX_N
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: VBUS_A1
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: VBUS_A2
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: FE
+      mpn: '692122030100'
+      footprint: Vela:J_USBA
+      variant: ALL
+      dnp: false
+  J_HDMI_OUT:
+    ref: J8
+    description: HDMI-A output
+    mpn: '685119134923'
+    footprint: Vela:J_HDMI_OUT
+    pins:
+    - pin: '1'
+      net: HDMI_D2_P
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: HDMI_D2_N
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: HDMI_D1_P
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: HDMI_D1_N
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: HDMI_D0_P
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: HDMI_D0_N
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: HDMI_CLK_P
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: HDMI_CLK_N
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: HDMI_CEC
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: HDMI_DDC_SCL
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: HDMI_DDC_SDA
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: +5V
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: HDMI_HPD
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_OUT
+      variant: ALL
+      dnp: false
+  J_HDMI_IN:
+    ref: J9
+    description: HDMI-A input
+    mpn: '685119134923'
+    footprint: Vela:J_HDMI_IN
+    pins:
+    - pin: '1'
+      net: HDMI_IN_D2_P
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: HDMI_IN_D2_N
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: HDMI_IN_D1_P
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: HDMI_IN_D1_N
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: HDMI_IN_D0_P
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: HDMI_IN_D0_N
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: HDMI_IN_CLK_P
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: HDMI_IN_CLK_N
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '15'
+      net: HDMI_IN_DDC_SCL
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '16'
+      net: HDMI_IN_DDC_SDA
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '18'
+      net: +5V
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+    - pin: '19'
+      net: HDMI_IN_HPD
+      mpn: '685119134923'
+      footprint: Vela:J_HDMI_IN
+      variant: FULL
+      dnp: false
+  J_USBC:
+    ref: J6
+    description: USB-C 3.2 Gen1 data port
+    mpn: USB4105-GF-A
+    footprint: Vela:J_USBC
+    pins:
+    - pin: '1'
+      net: USBC_DP
+      mpn: USB4105-GF-A
+      footprint: Vela:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: USBC_DM
+      mpn: USB4105-GF-A
+      footprint: Vela:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: USBC_SSRX_P
+      mpn: USB4105-GF-A
+      footprint: Vela:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: USBC_SSRX_N
+      mpn: USB4105-GF-A
+      footprint: Vela:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: USBC_SSTX_P
+      mpn: USB4105-GF-A
+      footprint: Vela:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: USBC_SSTX_N
+      mpn: USB4105-GF-A
+      footprint: Vela:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: USBC_CC1
+      mpn: USB4105-GF-A
+      footprint: Vela:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: USBC_CC2
+      mpn: USB4105-GF-A
+      footprint: Vela:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: VBUS_C
+      mpn: USB4105-GF-A
+      footprint: Vela:J_USBC
+      variant: ALL
+      dnp: false
+  J_CAN:
+    ref: J14
+    description: Isolated CAN-FD 4-pin pluggable terminal
+    mpn: MC 1,5/4-G-3,5
+    footprint: Vela:J_CAN
+    pins:
+    - pin: '1'
+      net: CAN_H
+      mpn: MC 1,5/4-G-3,5
+      footprint: Vela:J_CAN
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CAN_L
+      mpn: MC 1,5/4-G-3,5
+      footprint: Vela:J_CAN
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND_ISO_CAN
+      mpn: MC 1,5/4-G-3,5
+      footprint: Vela:J_CAN
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: CAN_SHLD
+      mpn: MC 1,5/4-G-3,5
+      footprint: Vela:J_CAN
+      variant: ALL
+      dnp: false
+  J_FPD:
+    ref: J13
+    description: Quad mini-FAKRA FPD-Link III input with PoC
+    mpn: HFM-QUAD-Z
+    footprint: Vela:J_FPD
+    pins:
+    - pin: '1'
+      net: FPD0_D
+      mpn: HFM-QUAD-Z
+      footprint: Vela:J_FPD
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: FPD1_D
+      mpn: HFM-QUAD-Z
+      footprint: Vela:J_FPD
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: FPD2_D
+      mpn: HFM-QUAD-Z
+      footprint: Vela:J_FPD
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: FPD3_D
+      mpn: HFM-QUAD-Z
+      footprint: Vela:J_FPD
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: FPD_POC0
+      mpn: HFM-QUAD-Z
+      footprint: Vela:J_FPD
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: FPD_POC1
+      mpn: HFM-QUAD-Z
+      footprint: Vela:J_FPD
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: FPD_POC2
+      mpn: HFM-QUAD-Z
+      footprint: Vela:J_FPD
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: FPD_POC3
+      mpn: HFM-QUAD-Z
+      footprint: Vela:J_FPD
+      variant: FULL
+      dnp: false
+  J_SVC:
+    ref: J7
+    description: Service USB-C 2.0 (FT4232H + SoC USB0)
+    mpn: USB4105-GF-A
+    footprint: Vela:J_SVC
+    pins:
+    - pin: '1'
+      net: SVC_VBUS
+      mpn: USB4105-GF-A
+      footprint: Vela:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SVC_CC1
+      mpn: USB4105-GF-A
+      footprint: Vela:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SVC_CC2
+      mpn: USB4105-GF-A
+      footprint: Vela:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SVC_HS_DP
+      mpn: USB4105-GF-A
+      footprint: Vela:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SVC_HS_DM
+      mpn: USB4105-GF-A
+      footprint: Vela:J_SVC
+      variant: ALL
+      dnp: false
+  J_SD:
+    ref: J25
+    description: microSD push-push
+    mpn: 104031-0811
+    footprint: Vela:J_SD
+    pins:
+    - pin: '1'
+      net: SD_VDD
+      mpn: 104031-0811
+      footprint: Vela:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SDC2_CMD
+      mpn: 104031-0811
+      footprint: Vela:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SDC2_CLK
+      mpn: 104031-0811
+      footprint: Vela:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SDC2_D0
+      mpn: 104031-0811
+      footprint: Vela:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: SDC2_D1
+      mpn: 104031-0811
+      footprint: Vela:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: SDC2_D2
+      mpn: 104031-0811
+      footprint: Vela:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: SDC2_D3
+      mpn: 104031-0811
+      footprint: Vela:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: SD_CARD_DET_N
+      mpn: 104031-0811
+      footprint: Vela:J_SD
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: SD_VDDIO
+      mpn: 104031-0811
+      footprint: Vela:J_SD
+      variant: ALL
+      dnp: false
+  J_SIM:
+    ref: J17
+    description: Dual stacked nano-SIM push-push
+    mpn: SIM-DUAL-NANO
+    footprint: Vela:J_SIM
+    pins:
+    - pin: '7'
+      net: SIM2_VCC
+      mpn: SIM-DUAL-NANO
+      footprint: Vela:J_SIM
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: SIM2_RST
+      mpn: SIM-DUAL-NANO
+      footprint: Vela:J_SIM
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: SIM2_CLK
+      mpn: SIM-DUAL-NANO
+      footprint: Vela:J_SIM
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: SIM2_IO
+      mpn: SIM-DUAL-NANO
+      footprint: Vela:J_SIM
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: SIM2_DET
+      mpn: SIM-DUAL-NANO
+      footprint: Vela:J_SIM
+      variant: FULL
+      dnp: false
+  SW_PWR:
+    ref: SW1
+    description: R/A tactile switch PHONE_ON_N
+    mpn: PTS645VL58-2 LFS
+    footprint: Vela:SW_PWR
+    pins: []
+  SW_RST:
+    ref: SW2
+    description: R/A tactile switch PM_RESIN_N
+    mpn: PTS645VL58-2 LFS
+    footprint: Vela:SW_RST
+    pins: []
+  SW_EDL:
+    ref: SW3
+    description: R/A tactile switch EDL_REQ_BTN
+    mpn: PTS645VL58-2 LFS
+    footprint: Vela:SW_EDL
+    pins: []
+  J_GNSS:
+    ref: J15
+    description: GNSS SMA edge jack
+    mpn: '132134'
+    footprint: Vela:J_GNSS
+    pins:
+    - pin: '1'
+      net: GNSS_ANT
+      mpn: '132134'
+      footprint: Vela:J_GNSS
+      variant: FULL
+      dnp: false
+  U_SOM:
+    ref: U20
+    description: TurboX C6490 industrial SoM (QCS6490), LGA solder-down
+    mpn: TURBOX-C6490-IND
+    footprint: Vela:U_SOM
+    pins:
+    - pin: A1
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: A2
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: A3
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: A4
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: A5
+      net: VBATT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: A6
+      net: VBATT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: A7
+      net: VBATT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: A8
+      net: VBATT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AA1
+      net: +1V8_IO
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AA11
+      net: USB_SS_HS_SEL
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB1
+      net: PCIE1_REFCLK_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB10
+      net: USB0_HS_DP
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB11
+      net: USB1_HS_DP
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB14
+      net: USB0_SS_TX_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB15
+      net: USB0_SS_RX_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB2
+      net: PCIE1_TX0_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB20
+      net: DBG_UART_TX
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB3
+      net: PCIE1_RX0_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB4
+      net: PCIE1_TX1_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB5
+      net: PCIE1_RX1_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB6
+      net: PCIE1_RESET_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB7
+      net: PCIE1_CLK_REQ_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AB8
+      net: PCIE1_WAKE_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC1
+      net: PCIE1_REFCLK_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC10
+      net: USB0_HS_DM
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC11
+      net: USB1_HS_DM
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC14
+      net: USB0_SS_TX_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC15
+      net: USB0_SS_RX_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC2
+      net: PCIE1_TX0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC20
+      net: DBG_UART_RX
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC21
+      net: SOM_FAULT_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC3
+      net: PCIE1_RX0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC4
+      net: PCIE1_TX1_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AC5
+      net: PCIE1_RX1_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AUX_RX
+      net: QUP_UART_AUX_RX
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: AUX_TX
+      net: QUP_UART_AUX_TX
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: B1
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: B2
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: B3
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: B4
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: B5
+      net: VBATT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: B6
+      net: VBATT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: B7
+      net: VBATT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: B8
+      net: VBATT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C1
+      net: VPH_PWR
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C10A
+      net: CSI2_D0_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C10B
+      net: CSI2_D0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C11A
+      net: CSI2_D1_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C11B
+      net: CSI2_D1_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C12A
+      net: CSI2_CLK_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C12B
+      net: CSI2_CLK_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C13A
+      net: CSI2_D2_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C13B
+      net: CSI2_D2_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C14A
+      net: CSI2_D3_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C14B
+      net: CSI2_D3_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C15
+      net: USB0_CC1
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C15A
+      net: CSI3_D0_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C15B
+      net: CSI3_D0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C16A
+      net: CSI3_D1_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C16B
+      net: CSI3_D1_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C17A
+      net: CSI3_CLK_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C17B
+      net: CSI3_CLK_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C18A
+      net: CSI3_D2_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C18B
+      net: CSI3_D2_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C19A
+      net: CSI3_D3_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C19B
+      net: CSI3_D3_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C2
+      net: VPH_PWR
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C20
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C20A
+      net: CSI4_D0_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C20B
+      net: CSI4_D0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C21A
+      net: CSI4_D1_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C21B
+      net: CSI4_D1_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C22A
+      net: CSI4_CLK_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C22B
+      net: CSI4_CLK_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C3
+      net: VPH_PWR
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C4
+      net: BATT_ID
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C5
+      net: VBATT_PACK_SNS_M
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: C6
+      net: BATT_THERM
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: CS0A
+      net: CSI0_D0_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: CS0B
+      net: CSI0_D0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: CS2A
+      net: CSI0_CLK_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: CS2B
+      net: CSI0_CLK_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: CS5A
+      net: CSI1_D0_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: CS5B
+      net: CSI1_D0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: CS7A
+      net: CSI1_CLK_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: CS7B
+      net: CSI1_CLK_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: D1
+      net: VPH_PWR
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: D15
+      net: USB0_CC2
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: D20
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS0
+      net: DSI0_CLK_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS1
+      net: DSI0_CLK_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS2
+      net: DSI0_D0_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS3
+      net: DSI0_D0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS4
+      net: DSI0_D1_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS5
+      net: DSI0_D1_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS6
+      net: DSI0_D2_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS7
+      net: DSI0_D2_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS8
+      net: DSI0_D3_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: DS9
+      net: DSI0_D3_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: E1
+      net: USB_THERM
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: E3
+      net: VBATT_VSNS_P
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: EXP_RX
+      net: QUP_UART_EXP_RX
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: EXP_TX
+      net: QUP_UART_EXP_TX
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: F3
+      net: VBATT_VSNS_M
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: G2
+      net: PM_USB_OPTION
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: GNS_RX
+      net: QUP_UART_GNSS_RX
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: GNS_TX
+      net: QUP_UART_GNSS_TX
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: H4
+      net: CBL_PWR_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: I20C
+      net: QUP_I2C0_SCL
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: I20D
+      net: QUP_I2C0_SDA
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: I22C
+      net: QUP_I2C2_SCL
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: I22D
+      net: QUP_I2C2_SDA
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: L8
+      net: PM_RESIN_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: M1
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: M2
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: M3
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: M4
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: M7
+      net: FORCED_USB_BOOT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: M8
+      net: PHONE_ON_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: MI2S_C
+      net: LPASS_MI2S_SCK
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: MI2S_D
+      net: LPASS_MI2S_DOUT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: MI2S_W
+      net: LPASS_MI2S_WS
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: N1
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: N2
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: N3
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: N4
+      net: GND
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: SP0C
+      net: QUP_SPI0_SCK
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: SP0I
+      net: QUP_SPI0_MISO
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: SP0M
+      net: QUP_SPI0_MOSI
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: SP0S
+      net: QUP_SPI0_CS0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: SP1C
+      net: QUP_SPI1_SCK
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: SP1I
+      net: QUP_SPI1_MISO
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: SP1M
+      net: QUP_SPI1_MOSI
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: SP1S0
+      net: QUP_SPI1_CS0_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: SP1S1
+      net: QUP_SPI1_CS1_N
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: T20
+      net: CCI3_SDA
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: T21
+      net: CCI2_SDA
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: T22
+      net: CCI2_SCL
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM0
+      net: GPIO_LED_SYS
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM1
+      net: GPIO_REC_BTN
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM10
+      net: GPIO_TPM_RST
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM11
+      net: GPIO_EXP_INT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM12
+      net: GPIO_SRC_DC
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM13
+      net: GPIO_SRC_POE
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM14
+      net: GPIO_SRC_LOWLINE
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM15
+      net: GPIO_PD_INT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM16
+      net: GPIO_UB960_PDB
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM17
+      net: GPIO_TC358743_INT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM18
+      net: GPIO_LT9611_INT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM19
+      net: GPIO_M2B_RESET
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM2
+      net: GPIO_CAN_TERM
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM20
+      net: GPIO_CSIMUX_SEL
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM21
+      net: GPIO_SIM_SEL
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM22
+      net: CAM0_GPIO0
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM23
+      net: CAM0_GPIO1
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM24
+      net: CAM1_GPIO0
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM25
+      net: CAM1_GPIO1
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM26
+      net: CAM2_GPIO0
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM27
+      net: CAM2_GPIO1
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM28
+      net: GPIO_1V8_EN
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM29
+      net: GPIO_FAN_ALERT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM3
+      net: GPIO_CAN_INT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM30
+      net: GPIO_PSW_GPIO
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM31
+      net: EXP_GPIO0_1V8
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM32
+      net: EXP_GPIO1_1V8
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM33
+      net: EXP_GPIO2_1V8
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM34
+      net: EXP_GPIO3_1V8
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM35
+      net: EXP_GPIO4_1V8
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM36
+      net: EXP_GPIO5_1V8
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM37
+      net: EXP_GPIO6_1V8
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM38
+      net: EXP_GPIO7_1V8
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM4
+      net: GPIO_IMU_INT1
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM5
+      net: GPIO_IMU_INT2
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM6
+      net: GPIO_GNSS_PPS
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM7
+      net: GPIO_GNSS_RST
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM8
+      net: GPIO_GNSS_EXTINT
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: TLMM9
+      net: GPIO_TPM_IRQ
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: U20
+      net: CCI3_SCL
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: U22
+      net: CCI1_SDA
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: V1
+      net: VCOIN
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: V20
+      net: CCI0_SDA
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: V21
+      net: CCI0_SCL
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: V22
+      net: CCI1_SCL
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: Y4
+      net: VREG_L6C_2P96
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+    - pin: Y5
+      net: VREG_L9C_2P96
+      mpn: TURBOX-C6490-IND
+      footprint: Vela:U_SOM
+      variant: ALL
+      dnp: false
+  J_M2M:
+    ref: J4
+    description: M.2 M-key socket, NVMe PCIe Gen3 x2
+    mpn: 2199230-4
+    footprint: Vela:J_M2M
+    pins:
+    - pin: '1'
+      net: +3V3_NVME
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +3V3_NVME
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PSW_NVME_CLK_P
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: PSW_NVME_CLK_N
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: PSW_NVME_CLKREQ_N
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: PSW_NVME_PERST_N
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: PSW_NVME_TX_P
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: PSW_NVME_TX_N
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: PSW_NVME_RX_P
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: PSW_NVME_RX_N
+      mpn: 2199230-4
+      footprint: Vela:J_M2M
+      variant: ALL
+      dnp: false
+  J_M2B:
+    ref: J16
+    description: M.2 B-key 5G socket (USB 3.2 Gen1)
+    mpn: 2199230-3
+    footprint: Vela:J_M2B
+    pins:
+    - pin: '1'
+      net: +3V3_5G
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: M2B_HS_DP
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: M2B_HS_DM
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: SIM1_DET
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: SIM1_IO
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: SIM1_CLK
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: SIM1_RST
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '13'
+      net: SIM1_VCC
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '14'
+      net: M2B_RESET_N
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '15'
+      net: M2B_W_DISABLE
+      mpn: 2199230-3
+      footprint: Vela:J_M2B
+      variant: FULL
+      dnp: false
+  J_CSI0:
+    ref: J10
+    description: 22-pin CSI-2 FPC 0
+    mpn: FH12-22S-0.5SH(55)
+    footprint: Vela:J_CSI0
+    pins:
+    - pin: '2'
+      net: CSI0_D0_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: CSI0_D0_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CSI0_D1_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: CSI0_D1_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: CSI0_CLK_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: CSI0_CLK_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: CSI0_D2_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: CSI0_D2_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: CSI0_D3_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: CSI0_D3_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: CAM0_GPIO0_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: CAM0_GPIO1_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: CCI0_SCL_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: CCI0_SDA_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: CAM0_3V3
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI0
+      variant: ALL
+      dnp: false
+  J_CSI1:
+    ref: J11
+    description: 22-pin CSI-2 FPC 1
+    mpn: FH12-22S-0.5SH(55)
+    footprint: Vela:J_CSI1
+    pins:
+    - pin: '2'
+      net: CSI1_D0_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: CSI1_D0_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CSI1_D1_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: CSI1_D1_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: CSI1_CLK_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: CSI1_CLK_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: CSI1_D2_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: CSI1_D2_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: CSI1_D3_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: CSI1_D3_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: CAM1_GPIO0_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: CAM1_GPIO1_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: CCI1_SCL_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: CCI1_SDA_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: CAM1_3V3
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI1
+      variant: ALL
+      dnp: false
+  J_CSI2:
+    ref: J12
+    description: 22-pin CSI-2 FPC 2
+    mpn: FH12-22S-0.5SH(55)
+    footprint: Vela:J_CSI2
+    pins:
+    - pin: '2'
+      net: CSI2_CONN_D0_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: CSI2_CONN_D0_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CSI2_CONN_D1_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: CSI2_CONN_D1_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: CSI2_CONN_CLK_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: CSI2_CONN_CLK_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: CSI2_CONN_D2_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: CSI2_CONN_D2_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: CSI2_CONN_D3_N
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: CSI2_CONN_D3_P
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: CAM2_GPIO0_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: CAM2_GPIO1_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: CCI2_SCL_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: CCI2_SDA_CAM
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: CAM2_3V3
+      mpn: FH12-22S-0.5SH(55)
+      footprint: Vela:J_CSI2
+      variant: ALL
+      dnp: false
+  J_MIC:
+    ref: J21
+    description: Mic-board FPC 8-pin 0.5 mm
+    mpn: FH12-8S-0.5SH(55)
+    footprint: Vela:J_MIC
+    pins:
+    - pin: '1'
+      net: +1V8
+      mpn: FH12-8S-0.5SH(55)
+      footprint: Vela:J_MIC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: LPASS_DMIC0_CLK
+      mpn: FH12-8S-0.5SH(55)
+      footprint: Vela:J_MIC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: LPASS_DMIC0_DATA
+      mpn: FH12-8S-0.5SH(55)
+      footprint: Vela:J_MIC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: LPASS_DMIC1_CLK
+      mpn: FH12-8S-0.5SH(55)
+      footprint: Vela:J_MIC
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: LPASS_DMIC1_DATA
+      mpn: FH12-8S-0.5SH(55)
+      footprint: Vela:J_MIC
+      variant: ALL
+      dnp: false
+  J_EXP:
+    ref: J24
+    description: 2x20 expansion header internal
+    mpn: TSW-120-07-G-D
+    footprint: Vela:J_EXP
+    pins:
+    - pin: '1'
+      net: EXP_3V3
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +5V
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: EXP_I2C_SDA
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: +5V
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: EXP_I2C_SCL
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: EXP_GPIO0
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: EXP_UART_TX
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: EXP_UART_RX
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: EXP_GPIO1
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: EXP_GPIO2
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: EXP_GPIO3
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: EXP_GPIO4
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: EXP_GPIO5
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: EXP_GPIO6
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: EXP_SPI_MOSI
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: EXP_SPI_MISO
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: EXP_GPIO7
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '23'
+      net: EXP_SPI_SCK
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: EXP_SPI_CE0
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: EXP_SPI_CE1
+      mpn: TSW-120-07-G-D
+      footprint: Vela:J_EXP
+      variant: ALL
+      dnp: false
+  J_FAN:
+    ref: J23
+    description: 4-pin PWM fan header 12 V
+    mpn: 47053-1000
+    footprint: Vela:J_FAN
+    pins:
+    - pin: '2'
+      net: +12V
+      mpn: 47053-1000
+      footprint: Vela:J_FAN
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: FAN_TACH
+      mpn: 47053-1000
+      footprint: Vela:J_FAN
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: FAN_PWM
+      mpn: 47053-1000
+      footprint: Vela:J_FAN
+      variant: FULL
+      dnp: false
+  J_SPK:
+    ref: J22
+    description: Speaker 2-pin JST-PH
+    mpn: S2B-PH-SM4-TB
+    footprint: Vela:J_SPK
+    pins:
+    - pin: '1'
+      net: SPK_P
+      mpn: S2B-PH-SM4-TB
+      footprint: Vela:J_SPK
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SPK_N
+      mpn: S2B-PH-SM4-TB
+      footprint: Vela:J_SPK
+      variant: ALL
+      dnp: false
+  J_ANTW1:
+    ref: J18
+    description: Wi-Fi/BT U.FL ANT_2G_5G_CH0
+    mpn: U.FL-R-SMT-1(10)
+    footprint: Vela:J_ANTW1
+    pins:
+    - pin: '1'
+      net: ANT_2G_5G_CH0
+      mpn: U.FL-R-SMT-1(10)
+      footprint: Vela:J_ANTW1
+      variant: ALL
+      dnp: false
+  J_ANTW2:
+    ref: J19
+    description: Wi-Fi/BT U.FL ANT_2G_5G_CH1
+    mpn: U.FL-R-SMT-1(10)
+    footprint: Vela:J_ANTW2
+    pins:
+    - pin: '1'
+      net: ANT_2G_5G_CH1
+      mpn: U.FL-R-SMT-1(10)
+      footprint: Vela:J_ANTW2
+      variant: ALL
+      dnp: false
+  J_ANTW3:
+    ref: J20
+    description: Wi-Fi/BT U.FL ANT_BT_3RD
+    mpn: U.FL-R-SMT-1(10)
+    footprint: Vela:J_ANTW3
+    pins:
+    - pin: '1'
+      net: ANT_BT_3RD
+      mpn: U.FL-R-SMT-1(10)
+      footprint: Vela:J_ANTW3
+      variant: DNP
+      dnp: true
+som_pins:
+- pin: A5
+  name: VBATT
+  kind: pwr
+  net: VBATT
+- pin: A6
+  name: VBATT
+  kind: pwr
+  net: VBATT
+- pin: A7
+  name: VBATT
+  kind: pwr
+  net: VBATT
+- pin: A8
+  name: VBATT
+  kind: pwr
+  net: VBATT
+- pin: B5
+  name: VBATT
+  kind: pwr
+  net: VBATT
+- pin: B6
+  name: VBATT
+  kind: pwr
+  net: VBATT
+- pin: B7
+  name: VBATT
+  kind: pwr
+  net: VBATT
+- pin: B8
+  name: VBATT
+  kind: pwr
+  net: VBATT
+- pin: C1
+  name: VPH_PWR
+  kind: io
+  net: VPH_PWR
+- pin: C2
+  name: VPH_PWR
+  kind: io
+  net: VPH_PWR
+- pin: C3
+  name: VPH_PWR
+  kind: io
+  net: VPH_PWR
+- pin: D1
+  name: VPH_PWR
+  kind: io
+  net: VPH_PWR
+- pin: D2
+  name: VPH_PWR
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: D3
+  name: VPH_PWR
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: A1
+  name: GND
+  kind: gnd
+  net: GND
+- pin: A2
+  name: GND
+  kind: gnd
+  net: GND
+- pin: A3
+  name: GND
+  kind: gnd
+  net: GND
+- pin: A4
+  name: GND
+  kind: gnd
+  net: GND
+- pin: B1
+  name: GND
+  kind: gnd
+  net: GND
+- pin: B2
+  name: GND
+  kind: gnd
+  net: GND
+- pin: B3
+  name: GND
+  kind: gnd
+  net: GND
+- pin: B4
+  name: GND
+  kind: gnd
+  net: GND
+- pin: C20
+  name: GND
+  kind: gnd
+  net: GND
+- pin: D20
+  name: GND
+  kind: gnd
+  net: GND
+- pin: M1
+  name: GND
+  kind: gnd
+  net: GND
+- pin: M2
+  name: GND
+  kind: gnd
+  net: GND
+- pin: M3
+  name: GND
+  kind: gnd
+  net: GND
+- pin: M4
+  name: GND
+  kind: gnd
+  net: GND
+- pin: N1
+  name: GND
+  kind: gnd
+  net: GND
+- pin: N2
+  name: GND
+  kind: gnd
+  net: GND
+- pin: N3
+  name: GND
+  kind: gnd
+  net: GND
+- pin: N4
+  name: GND
+  kind: gnd
+  net: GND
+- pin: M8
+  name: PHONE_ON_N
+  kind: io
+  net: PHONE_ON_N
+- pin: L8
+  name: PM_RESIN_N
+  kind: io
+  net: PM_RESIN_N
+- pin: M7
+  name: FORCED_USB_BOOT
+  kind: io
+  net: FORCED_USB_BOOT
+- pin: H4
+  name: CBL_PWR_N
+  kind: io
+  net: CBL_PWR_N
+- pin: AC21
+  name: FAULT_N
+  kind: io
+  net: SOM_FAULT_N
+- pin: E3
+  name: VBATT_VSNS_P
+  kind: io
+  net: VBATT_VSNS_P
+- pin: F3
+  name: VBATT_VSNS_M
+  kind: io
+  net: VBATT_VSNS_M
+- pin: C5
+  name: VBATT_PACK_SNS_M
+  kind: io
+  net: VBATT_PACK_SNS_M
+- pin: G2
+  name: PM_USB_OPTION
+  kind: io
+  net: PM_USB_OPTION
+- pin: E1
+  name: USB_THERM
+  kind: io
+  net: USB_THERM
+- pin: AA11
+  name: USB_SS_HS_SEL
+  kind: io
+  net: USB_SS_HS_SEL
+- pin: C6
+  name: BATT_THERM
+  kind: io
+  net: BATT_THERM
+- pin: C4
+  name: BATT_ID
+  kind: io
+  net: BATT_ID
+- pin: V1
+  name: VCOIN
+  kind: io
+  net: VCOIN
+- pin: AA1
+  name: VREG_L18B_1P8
+  kind: pwr
+  net: +1V8_IO
+- pin: Y5
+  name: VREG_L9C_2P96
+  kind: pwr
+  net: VREG_L9C_2P96
+- pin: Y4
+  name: VREG_L6C_2P96
+  kind: pwr
+  net: VREG_L6C_2P96
+- pin: AB1
+  name: PCIE1_REFCLK_P
+  kind: io
+  net: PCIE1_REFCLK_P
+- pin: AC1
+  name: PCIE1_REFCLK_N
+  kind: io
+  net: PCIE1_REFCLK_N
+- pin: AB2
+  name: PCIE1_TX0_P
+  kind: io
+  net: PCIE1_TX0_P
+- pin: AC2
+  name: PCIE1_TX0_N
+  kind: io
+  net: PCIE1_TX0_N
+- pin: AB3
+  name: PCIE1_RX0_P
+  kind: io
+  net: PCIE1_RX0_P
+- pin: AC3
+  name: PCIE1_RX0_N
+  kind: io
+  net: PCIE1_RX0_N
+- pin: AB4
+  name: PCIE1_TX1_P
+  kind: io
+  net: PCIE1_TX1_P
+- pin: AC4
+  name: PCIE1_TX1_N
+  kind: io
+  net: PCIE1_TX1_N
+- pin: AB5
+  name: PCIE1_RX1_P
+  kind: io
+  net: PCIE1_RX1_P
+- pin: AC5
+  name: PCIE1_RX1_N
+  kind: io
+  net: PCIE1_RX1_N
+- pin: AB6
+  name: PCIE1_RESET_N
+  kind: io
+  net: PCIE1_RESET_N
+- pin: AB7
+  name: PCIE1_CLK_REQ_N
+  kind: io
+  net: PCIE1_CLK_REQ_N
+- pin: AB8
+  name: PCIE1_WAKE_N
+  kind: io
+  net: PCIE1_WAKE_N
+- pin: AB14
+  name: USB0_SS_TX_P
+  kind: io
+  net: USB0_SS_TX_P
+- pin: AC14
+  name: USB0_SS_TX_N
+  kind: io
+  net: USB0_SS_TX_N
+- pin: AB15
+  name: USB0_SS_RX_P
+  kind: io
+  net: USB0_SS_RX_P
+- pin: AC15
+  name: USB0_SS_RX_N
+  kind: io
+  net: USB0_SS_RX_N
+- pin: AB10
+  name: USB0_HS_DP
+  kind: io
+  net: USB0_HS_DP
+- pin: AC10
+  name: USB0_HS_DM
+  kind: io
+  net: USB0_HS_DM
+- pin: AB11
+  name: USB1_HS_DP
+  kind: io
+  net: USB1_HS_DP
+- pin: AC11
+  name: USB1_HS_DM
+  kind: io
+  net: USB1_HS_DM
+- pin: C15
+  name: USB0_CC1
+  kind: io
+  net: USB0_CC1
+- pin: D15
+  name: USB0_CC2
+  kind: io
+  net: USB0_CC2
+- pin: DS0
+  name: DSI0_CLK_P
+  kind: io
+  net: DSI0_CLK_P
+- pin: DS1
+  name: DSI0_CLK_N
+  kind: io
+  net: DSI0_CLK_N
+- pin: DS2
+  name: DSI0_D0_P
+  kind: io
+  net: DSI0_D0_P
+- pin: DS3
+  name: DSI0_D0_N
+  kind: io
+  net: DSI0_D0_N
+- pin: DS4
+  name: DSI0_D1_P
+  kind: io
+  net: DSI0_D1_P
+- pin: DS5
+  name: DSI0_D1_N
+  kind: io
+  net: DSI0_D1_N
+- pin: DS6
+  name: DSI0_D2_P
+  kind: io
+  net: DSI0_D2_P
+- pin: DS7
+  name: DSI0_D2_N
+  kind: io
+  net: DSI0_D2_N
+- pin: DS8
+  name: DSI0_D3_P
+  kind: io
+  net: DSI0_D3_P
+- pin: DS9
+  name: DSI0_D3_N
+  kind: io
+  net: DSI0_D3_N
+- pin: CS0A
+  name: CSI0_D0_P
+  kind: io
+  net: CSI0_D0_P
+- pin: CS0B
+  name: CSI0_D0_N
+  kind: io
+  net: CSI0_D0_N
+- pin: CS1A
+  name: CSI0_D1_P
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS1B
+  name: CSI0_D1_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS2A
+  name: CSI0_CLK_P
+  kind: io
+  net: CSI0_CLK_P
+- pin: CS2B
+  name: CSI0_CLK_N
+  kind: io
+  net: CSI0_CLK_N
+- pin: CS3A
+  name: CSI0_D2_P
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS3B
+  name: CSI0_D2_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS4A
+  name: CSI0_D3_P
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS4B
+  name: CSI0_D3_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS5A
+  name: CSI1_D0_P
+  kind: io
+  net: CSI1_D0_P
+- pin: CS5B
+  name: CSI1_D0_N
+  kind: io
+  net: CSI1_D0_N
+- pin: CS6A
+  name: CSI1_D1_P
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS6B
+  name: CSI1_D1_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS7A
+  name: CSI1_CLK_P
+  kind: io
+  net: CSI1_CLK_P
+- pin: CS7B
+  name: CSI1_CLK_N
+  kind: io
+  net: CSI1_CLK_N
+- pin: CS8A
+  name: CSI1_D2_P
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS8B
+  name: CSI1_D2_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS9A
+  name: CSI1_D3_P
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: CS9B
+  name: CSI1_D3_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: C10A
+  name: CSI2_D0_P
+  kind: io
+  net: CSI2_D0_P
+- pin: C10B
+  name: CSI2_D0_N
+  kind: io
+  net: CSI2_D0_N
+- pin: C11A
+  name: CSI2_D1_P
+  kind: io
+  net: CSI2_D1_P
+- pin: C11B
+  name: CSI2_D1_N
+  kind: io
+  net: CSI2_D1_N
+- pin: C12A
+  name: CSI2_CLK_P
+  kind: io
+  net: CSI2_CLK_P
+- pin: C12B
+  name: CSI2_CLK_N
+  kind: io
+  net: CSI2_CLK_N
+- pin: C13A
+  name: CSI2_D2_P
+  kind: io
+  net: CSI2_D2_P
+- pin: C13B
+  name: CSI2_D2_N
+  kind: io
+  net: CSI2_D2_N
+- pin: C14A
+  name: CSI2_D3_P
+  kind: io
+  net: CSI2_D3_P
+- pin: C14B
+  name: CSI2_D3_N
+  kind: io
+  net: CSI2_D3_N
+- pin: C15A
+  name: CSI3_D0_P
+  kind: io
+  net: CSI3_D0_P
+- pin: C15B
+  name: CSI3_D0_N
+  kind: io
+  net: CSI3_D0_N
+- pin: C16A
+  name: CSI3_D1_P
+  kind: io
+  net: CSI3_D1_P
+- pin: C16B
+  name: CSI3_D1_N
+  kind: io
+  net: CSI3_D1_N
+- pin: C17A
+  name: CSI3_CLK_P
+  kind: io
+  net: CSI3_CLK_P
+- pin: C17B
+  name: CSI3_CLK_N
+  kind: io
+  net: CSI3_CLK_N
+- pin: C18A
+  name: CSI3_D2_P
+  kind: io
+  net: CSI3_D2_P
+- pin: C18B
+  name: CSI3_D2_N
+  kind: io
+  net: CSI3_D2_N
+- pin: C19A
+  name: CSI3_D3_P
+  kind: io
+  net: CSI3_D3_P
+- pin: C19B
+  name: CSI3_D3_N
+  kind: io
+  net: CSI3_D3_N
+- pin: C20A
+  name: CSI4_D0_P
+  kind: io
+  net: CSI4_D0_P
+- pin: C20B
+  name: CSI4_D0_N
+  kind: io
+  net: CSI4_D0_N
+- pin: C21A
+  name: CSI4_D1_P
+  kind: io
+  net: CSI4_D1_P
+- pin: C21B
+  name: CSI4_D1_N
+  kind: io
+  net: CSI4_D1_N
+- pin: C22A
+  name: CSI4_CLK_P
+  kind: io
+  net: CSI4_CLK_P
+- pin: C22B
+  name: CSI4_CLK_N
+  kind: io
+  net: CSI4_CLK_N
+- pin: V21
+  name: CCI_I2C0_SCL
+  kind: io
+  net: CCI0_SCL
+- pin: V20
+  name: CCI_I2C0_SDA
+  kind: io
+  net: CCI0_SDA
+- pin: V22
+  name: CCI_I2C1_SCL
+  kind: io
+  net: CCI1_SCL
+- pin: U22
+  name: CCI_I2C1_SDA
+  kind: io
+  net: CCI1_SDA
+- pin: T22
+  name: CCI_I2C2_SCL
+  kind: io
+  net: CCI2_SCL
+- pin: T21
+  name: CCI_I2C2_SDA
+  kind: io
+  net: CCI2_SDA
+- pin: U20
+  name: CCI_I2C3_SCL
+  kind: io
+  net: CCI3_SCL
+- pin: T20
+  name: CCI_I2C3_SDA
+  kind: io
+  net: CCI3_SDA
+- pin: MCLK0
+  name: CAM_MCLK0
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: MCLK1
+  name: CAM_MCLK1
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: MCLK2
+  name: CAM_MCLK2
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: MCLK3
+  name: CAM_MCLK3
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: MCLK4
+  name: CAM_MCLK4
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: SD_CLK
+  name: SDC2_CLK
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: SD_CMD
+  name: SDC2_CMD
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: SD_D0
+  name: SDC2_D0
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: SD_D1
+  name: SDC2_D1
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: SD_D2
+  name: SDC2_D2
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: SD_D3
+  name: SDC2_D3
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: M10
+  name: SD_CARD_DET_N
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: DM0C
+  name: LPASS_DMIC0_CLK
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: DM0D
+  name: LPASS_DMIC0_DATA
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: DM1C
+  name: LPASS_DMIC1_CLK
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: DM1D
+  name: LPASS_DMIC1_DATA
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: MI2S_C
+  name: LPASS_MI2S_SCK
+  kind: io
+  net: LPASS_MI2S_SCK
+- pin: MI2S_W
+  name: LPASS_MI2S_WS
+  kind: io
+  net: LPASS_MI2S_WS
+- pin: MI2S_D
+  name: LPASS_MI2S_DOUT
+  kind: io
+  net: LPASS_MI2S_DOUT
+- pin: AB20
+  name: DBG_UART_TX
+  kind: io
+  net: DBG_UART_TX
+- pin: AC20
+  name: DBG_UART_RX
+  kind: io
+  net: DBG_UART_RX
+- pin: AUX_TX
+  name: QUP_UART_AUX_TX
+  kind: io
+  net: QUP_UART_AUX_TX
+- pin: AUX_RX
+  name: QUP_UART_AUX_RX
+  kind: io
+  net: QUP_UART_AUX_RX
+- pin: GNS_TX
+  name: QUP_UART_GNSS_TX
+  kind: io
+  net: QUP_UART_GNSS_TX
+- pin: GNS_RX
+  name: QUP_UART_GNSS_RX
+  kind: io
+  net: QUP_UART_GNSS_RX
+- pin: EXP_TX
+  name: QUP_UART_EXP_TX
+  kind: io
+  net: QUP_UART_EXP_TX
+- pin: EXP_RX
+  name: QUP_UART_EXP_RX
+  kind: io
+  net: QUP_UART_EXP_RX
+- pin: I20C
+  name: QUP_I2C0_SCL
+  kind: io
+  net: QUP_I2C0_SCL
+- pin: I20D
+  name: QUP_I2C0_SDA
+  kind: io
+  net: QUP_I2C0_SDA
+- pin: I22C
+  name: QUP_I2C2_SCL
+  kind: io
+  net: QUP_I2C2_SCL
+- pin: I22D
+  name: QUP_I2C2_SDA
+  kind: io
+  net: QUP_I2C2_SDA
+- pin: SP0C
+  name: QUP_SPI0_SCK
+  kind: io
+  net: QUP_SPI0_SCK
+- pin: SP0M
+  name: QUP_SPI0_MOSI
+  kind: io
+  net: QUP_SPI0_MOSI
+- pin: SP0I
+  name: QUP_SPI0_MISO
+  kind: io
+  net: QUP_SPI0_MISO
+- pin: SP0S
+  name: QUP_SPI0_CS0_N
+  kind: io
+  net: QUP_SPI0_CS0_N
+- pin: SP1C
+  name: QUP_SPI1_SCK
+  kind: io
+  net: QUP_SPI1_SCK
+- pin: SP1M
+  name: QUP_SPI1_MOSI
+  kind: io
+  net: QUP_SPI1_MOSI
+- pin: SP1I
+  name: QUP_SPI1_MISO
+  kind: io
+  net: QUP_SPI1_MISO
+- pin: SP1S0
+  name: QUP_SPI1_CS0_N
+  kind: io
+  net: QUP_SPI1_CS0_N
+- pin: SP1S1
+  name: QUP_SPI1_CS1_N
+  kind: io
+  net: QUP_SPI1_CS1_N
+- pin: A25
+  name: ANT_2G_5G_CH0
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: D28
+  name: ANT_2G_5G_CH1
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: A22
+  name: ANT_BT_3RD
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: TLMM0
+  name: GPIO_00
+  kind: io
+  net: GPIO_LED_SYS
+- pin: TLMM1
+  name: GPIO_01
+  kind: io
+  net: GPIO_REC_BTN
+- pin: TLMM2
+  name: GPIO_02
+  kind: io
+  net: GPIO_CAN_TERM
+- pin: TLMM3
+  name: GPIO_03
+  kind: io
+  net: GPIO_CAN_INT
+- pin: TLMM4
+  name: GPIO_04
+  kind: io
+  net: GPIO_IMU_INT1
+- pin: TLMM5
+  name: GPIO_05
+  kind: io
+  net: GPIO_IMU_INT2
+- pin: TLMM6
+  name: GPIO_06
+  kind: io
+  net: GPIO_GNSS_PPS
+- pin: TLMM7
+  name: GPIO_07
+  kind: io
+  net: GPIO_GNSS_RST
+- pin: TLMM8
+  name: GPIO_08
+  kind: io
+  net: GPIO_GNSS_EXTINT
+- pin: TLMM9
+  name: GPIO_09
+  kind: io
+  net: GPIO_TPM_IRQ
+- pin: TLMM10
+  name: GPIO_10
+  kind: io
+  net: GPIO_TPM_RST
+- pin: TLMM11
+  name: GPIO_11
+  kind: io
+  net: GPIO_EXP_INT
+- pin: TLMM12
+  name: GPIO_12
+  kind: io
+  net: GPIO_SRC_DC
+- pin: TLMM13
+  name: GPIO_13
+  kind: io
+  net: GPIO_SRC_POE
+- pin: TLMM14
+  name: GPIO_14
+  kind: io
+  net: GPIO_SRC_LOWLINE
+- pin: TLMM15
+  name: GPIO_15
+  kind: io
+  net: GPIO_PD_INT
+- pin: TLMM16
+  name: GPIO_16
+  kind: io
+  net: GPIO_UB960_PDB
+- pin: TLMM17
+  name: GPIO_17
+  kind: io
+  net: GPIO_TC358743_INT
+- pin: TLMM18
+  name: GPIO_18
+  kind: io
+  net: GPIO_LT9611_INT
+- pin: TLMM19
+  name: GPIO_19
+  kind: io
+  net: GPIO_M2B_RESET
+- pin: TLMM20
+  name: GPIO_20
+  kind: io
+  net: GPIO_CSIMUX_SEL
+- pin: TLMM21
+  name: GPIO_21
+  kind: io
+  net: GPIO_SIM_SEL
+- pin: TLMM22
+  name: GPIO_22
+  kind: io
+  net: CAM0_GPIO0
+- pin: TLMM23
+  name: GPIO_23
+  kind: io
+  net: CAM0_GPIO1
+- pin: TLMM24
+  name: GPIO_24
+  kind: io
+  net: CAM1_GPIO0
+- pin: TLMM25
+  name: GPIO_25
+  kind: io
+  net: CAM1_GPIO1
+- pin: TLMM26
+  name: GPIO_26
+  kind: io
+  net: CAM2_GPIO0
+- pin: TLMM27
+  name: GPIO_27
+  kind: io
+  net: CAM2_GPIO1
+- pin: TLMM28
+  name: GPIO_28
+  kind: io
+  net: GPIO_1V8_EN
+- pin: TLMM29
+  name: GPIO_29
+  kind: io
+  net: GPIO_FAN_ALERT
+- pin: TLMM30
+  name: GPIO_30
+  kind: io
+  net: GPIO_PSW_GPIO
+- pin: TLMM31
+  name: GPIO_31
+  kind: io
+  net: EXP_GPIO0_1V8
+- pin: TLMM32
+  name: GPIO_32
+  kind: io
+  net: EXP_GPIO1_1V8
+- pin: TLMM33
+  name: GPIO_33
+  kind: io
+  net: EXP_GPIO2_1V8
+- pin: TLMM34
+  name: GPIO_34
+  kind: io
+  net: EXP_GPIO3_1V8
+- pin: TLMM35
+  name: GPIO_35
+  kind: io
+  net: EXP_GPIO4_1V8
+- pin: TLMM36
+  name: GPIO_36
+  kind: io
+  net: EXP_GPIO5_1V8
+- pin: TLMM37
+  name: GPIO_37
+  kind: io
+  net: EXP_GPIO6_1V8
+- pin: TLMM38
+  name: GPIO_38
+  kind: io
+  net: EXP_GPIO7_1V8
+- pin: TLMM39
+  name: GPIO_39
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: TLMM40
+  name: GPIO_40
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: TLMM41
+  name: GPIO_41
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: TLMM42
+  name: GPIO_42
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: TLMM43
+  name: GPIO_43
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: TLMM44
+  name: GPIO_44
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: TLMM45
+  name: GPIO_45
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: TLMM46
+  name: GPIO_46
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)
+- pin: TLMM47
+  name: GPIO_47
+  kind: io
+  net: null
+  reason: NC on carrier rev-A (NDA pad map pending)

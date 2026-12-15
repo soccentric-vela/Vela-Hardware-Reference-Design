@@ -1,0 +1,45 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 1191] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 525 >>
+stream
+BT /F1 9 Tf 30 810 Td
+(Vela rev-A enclosure - lid) Tj
+0 -12 Td
+(Lid - ADC12 die-cast \(volume\) / 6063-T6 CNC prototype; black anodise) Tj
+0 -12 Td
+(Plate 176.0 x 136.0 x 4.0; fins 29x 15.0 high, 2.0 thick, 6.0 pitch) Tj
+0 -12 Td
+(Pedestals: PED_SOM 40x32, PED_NVME 20x60, PED_5G 26x36,) Tj
+0 -12 Td
+(PED_DES 9x9, PED_HDIN 7x7, PED_PSW 10x10; flatness 0.05) Tj
+0 -12 Td
+(4x mic acoustic ports Ø1.0 at X 60/80/100/120, Y=30; 2x M2 mic-board bosses) Tj
+0 -12 Td
+(General tolerance ISO 2768-mK; finish mask thermal faces) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000242 00000 n 
+0000000818 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+888
+%%EOF
