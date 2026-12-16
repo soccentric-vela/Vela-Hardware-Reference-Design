@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "5aff294b-06e2-4c7b-a133-8aeb523d7a1e")
+		(uuid "54f100c4-65e1-4b45-a2d0-4765dc459f9e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "TestPoint_Pad_D1.0mm"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "419553e1-47f8-4534-8562-fb075db81802")
+		(uuid "0963d7e9-5f7f-41d7-9768-51cf55b0d556")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "08280e6a-c5ed-467f-ac11-2ae55dd63ee8")
+		(uuid "a3a2e12e-c9e3-439a-888f-ebd8a9160574")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7bda062d-3a2d-4f90-90ea-f068bfbe5867")
+		(uuid "3cec4212-547a-48cf-893c-8f50c6b2c483")
 		(effects
 			(font
 				(size 1.27 1.27)

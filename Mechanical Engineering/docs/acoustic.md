@@ -1,3 +1,0 @@
-# Vela rev-A Acoustic Design
-
-Four bottom-port PDM MEMS microphones (Knowles SPH0641LU4H-1) are mounted on the lid mic board Vela-MIC at X=60/80/100/120, Y=30 with 20 mm pitch. Acoustic ports: lid hole Ø1.0 mm, board hole Ø0.8 mm, total port length 5.3 mm (4.0 lid + 0.3 gasket + 1.0 board). Quarter-wave resonance f = 343/(4*(0.0053+0.6*0.0005)) = 15.3 kHz, well above the 8 kHz array band; spatial aliasing at 20 mm pitch is 8.6 kHz so software band-limits capture to <= 8 kHz (16 kHz sampling). A 0.3 mm acoustic gasket and Ø4 membrane seal each lid port against dust/IP40 while preserving response. The four Ø1.0 lid ports remove <0.5 % of fin area (included in thermal rounding).

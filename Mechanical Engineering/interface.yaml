@@ -127,7 +127,7 @@ internal_parts:   # size = [X, Y] after rotation, incl. pads; height above its b
   - {ref: U_GNSS,  desc: "MAX-M10S GNSS", mpn: "u-blox MAX-M10S-00B ⚠", x: 144.0, y: 18.0, size: [9.7, 10.1], height: 2.5, side: top, rot: 0, variant: FULL}
   - {ref: U_PSW,   desc: "PCIe Gen3 packet switch: x2 upstream (SoM PCIE1) -> x2 NVMe + x1 i226 (ISS-002)", mpn: "Diodes PI7C9X3G606GP ⚠ (port configuration per DS)", x: 114.0, y: 60.0, size: [10.0, 10.0], height: 1.5, side: top, rot: 0}
   - {ref: U_NVME,  desc: "+3V3_NVME buck (TPS56637, from +12V)", mpn: "TI TPS56637RPAR", x: 119.0, y: 46.0, size: [4.0, 4.0], height: 1.0, side: top, rot: 0}
-  - {ref: L_NVME,  desc: "+3V3_NVME inductor", mpn: "per TPS56637 DS ⚠", x: 119.0, y: 51.0, size: [5.5, 5.5], height: 4.8, side: top, rot: 0}
+  - {ref: L_NVME,  desc: "+3V3_NVME inductor", mpn: "per TPS56637 DS ⚠", x: 119.0, y: 51.5, size: [5.5, 5.5], height: 4.8, side: top, rot: 0}
   - {ref: U_VBAT,  desc: "VBATT buck 3.8 V (TPS56637, from +12V); SoM input rated 3.0 A (ISS-001)", mpn: "TI TPS56637RPAR", x: 118.0, y: 70.0, size: [4.0, 4.0], height: 1.0, side: top, rot: 0}
   - {ref: L_VBAT,  desc: "VBATT inductor", mpn: "per TPS56637 DS ⚠", x: 110.0, y: 70.0, size: [5.5, 5.5], height: 4.8, side: top, rot: 0}
   - {ref: U_12V,   desc: "LM5177 4-switch buck-boost controller, VSYS -> +12V 8 A", mpn: "TI LM5177RHFR ⚠", x: 110.0, y: 77.0, size: [5.0, 5.0], height: 1.0, side: top, rot: 0}
@@ -149,22 +149,22 @@ internal_parts:   # size = [X, Y] after rotation, incl. pads; height above its b
   - {ref: U_LT,    desc: "LT9611UXC DSI -> HDMI", mpn: "Lontium LT9611UXC ⚠", x: 88.0, y: 104.0, size: [8.0, 8.0], height: 0.9, side: top, rot: 0}
   - {ref: U_HDIN,  desc: "TC358743XBG HDMI-in -> CSI-2 (CSIPHY4)", mpn: "Toshiba TC358743XBG ⚠", x: 109.0, y: 110.0, size: [7.0, 7.0], height: 1.2, side: top, rot: 0, variant: FULL}
   - {ref: U_SSMUX, desc: "HD3SS3212 USB-C SS orientation mux", mpn: "TI HD3SS3212RKSR", x: 120.0, y: 117.0, size: [9.0, 3.5], height: 0.8, side: top, rot: 90}
-  - {ref: U_CAN,   desc: "MCP2518FD CAN-FD controller (GND domain)", mpn: "Microchip MCP2518FDT-E/QBB", x: 127.0, y: 113.0, size: [4.5, 3.0], height: 0.9, side: top, rot: 0}
-  - {ref: U_CANISO, desc: "ISO1044 isolated CAN-FD transceiver (straddles the iso barrier y = 114)", mpn: "TI ISO1044BDWVR ⚠", x: 142.0, y: 114.0, size: [7.5, 5.85], height: 2.65, side: top, rot: 0}
-  - {ref: U_CANPWR, desc: "UCC12050 isolated 5 V (straddles the iso barrier x = 134.5)", mpn: "TI UCC12050DVER", x: 134.5, y: 116.0, size: [7.5, 10.3], height: 2.65, side: top, rot: 90}
-  - {ref: K_TERM,  desc: "TLP3407SRH photoMOS: 120 Ohm termination (straddles y = 114)", mpn: "Toshiba TLP3407SRH ⚠", x: 148.0, y: 114.0, size: [3.0, 4.0], height: 2.1, side: top, rot: 0}
+  - {ref: U_CAN,   desc: "MCP2518FD CAN-FD controller (GND domain)", mpn: "Microchip MCP2518FDT-E/QBB", x: 126.5, y: 113.0, size: [4.5, 3.0], height: 0.9, side: top, rot: 0}
+  - {ref: U_CANISO, desc: "ISO1044 isolated CAN-FD transceiver (straddles the iso barrier y = 114)", mpn: "TI ISO1044BDWVR ⚠", x: 143.95, y: 114.0, size: [7.5, 5.85], height: 2.65, side: top, rot: 0}
+  - {ref: U_CANPWR, desc: "UCC12050 isolated 5 V (straddles the iso barrier x = 134.5)", mpn: "TI UCC12050DVER", x: 134.5, y: 115.5, size: [7.5, 10.3], height: 2.65, side: top, rot: 90}
+  - {ref: K_TERM,  desc: "TLP3407SRH photoMOS: 120 Ohm termination (straddles y = 114)", mpn: "Toshiba TLP3407SRH ⚠", x: 149.8, y: 114.0, size: [3.0, 4.0], height: 2.1, side: top, rot: 0}
   - {ref: U_POE,   desc: "TPS23730 802.3bt Type 3 PD + active-clamp forward controller (primary side)", mpn: "TI TPS23730RMTR", x: 32.0, y: 104.0, size: [5.0, 5.0], height: 1.0, side: top, rot: 0}
   - {ref: D_BR1,   desc: "PoE bridge, data pairs (>= 100 V, >= 2 A)", mpn: "per TPS23730EVM ⚠", x: 28.0, y: 98.0, size: [4.0, 5.0], height: 1.5, side: top, rot: 0}
   - {ref: D_BR2,   desc: "PoE bridge, spare pairs (>= 100 V, >= 2 A)", mpn: "per TPS23730EVM ⚠", x: 34.0, y: 98.0, size: [4.0, 5.0], height: 1.5, side: top, rot: 0}
   - {ref: D_TVSP,  desc: "PoE input TVS", mpn: "Littelfuse SMAJ58A", x: 40.0, y: 106.0, size: [5.4, 3.6], height: 2.3, side: top, rot: 0}
   - {ref: T_POE,   desc: "PoE forward transformer 12 V / 4 A, 1500 V; primary pins y > 94, secondary y < 94; slot under the body", mpn: "Würth 750318722 ⚠ per TPS23730 EVM", x: 47.0, y: 94.0, size: [14.0, 14.0], height: 11.0, side: top, rot: 0}
   - {ref: Q_OR1,   desc: "LM74700 OR FET, DC input (100 V)", mpn: "Infineon BSC070N10NS5 ⚠", x: 6.0, y: 100.0, size: [5.0, 6.0], height: 1.1, side: top, rot: 0}
-  - {ref: Q_OR2,   desc: "LM74700 OR FET, PoE 12 V", mpn: "Infineon BSC070N10NS5 ⚠", x: 12.0, y: 100.0, size: [5.0, 6.0], height: 1.1, side: top, rot: 0}
+  - {ref: Q_OR2,   desc: "LM74700 OR FET, PoE 12 V", mpn: "Infineon BSC070N10NS5 ⚠", x: 12.0, y: 99.6, size: [5.0, 6.0], height: 1.1, side: top, rot: 0}
   - {ref: Q_OR3,   desc: "LM74700 OR FET, USB-PD", mpn: "Infineon BSC070N10NS5 ⚠", x: 18.0, y: 100.0, size: [5.0, 6.0], height: 1.1, side: top, rot: 0, variant: FULL}
   - {ref: D_TVSIN, desc: "DC input TVS SMBJ36A", mpn: "Littelfuse SMBJ36A", x: 12.0, y: 105.0, size: [5.4, 3.6], height: 2.3, side: top, rot: 0}
-  - {ref: Q_EF,    desc: "LM5069 hot-swap FET (100 V)", mpn: "Infineon BSC070N10NS5 ⚠", x: 12.0, y: 110.0, size: [5.0, 6.0], height: 1.1, side: top, rot: 0}
+  - {ref: Q_EF,    desc: "LM5069 hot-swap FET (100 V)", mpn: "Infineon BSC070N10NS5 ⚠", x: 12.0, y: 110.4, size: [5.0, 6.0], height: 1.1, side: top, rot: 0}
   - {ref: U_EF,    desc: "LM5069 hot-swap / eFuse controller on VSYS (ILIM 6.0 A, OVP 40.5 V) (ISS-004)", mpn: "TI LM5069MM-2/NOPB ⚠", x: 19.0, y: 110.0, size: [3.0, 5.0], height: 1.1, side: top, rot: 0}
-  - {ref: U_PD,    desc: "TPS25750D USB-PD sink controller", mpn: "TI TPS25750DRJKR", x: 29.0, y: 118.0, size: [4.0, 6.0], height: 0.9, side: top, rot: 0, variant: FULL}
+  - {ref: U_PD,    desc: "TPS25750D USB-PD sink controller", mpn: "TI TPS25750DRJKR", x: 29.0, y: 117.8, size: [4.0, 6.0], height: 0.9, side: top, rot: 0, variant: FULL}
   - {ref: U_LSEXP1, desc: "J_EXP translators SN74AXC8T245 (SPI/UART/GPIO)", mpn: "TI SN74AXC8T245PWR", x: 140.0, y: 52.0, size: [5.0, 6.5], height: 1.2, side: bottom, rot: 0}
   - {ref: U_LSEXP2, desc: "J_EXP translators SN74AXC8T245 (GPIO)", mpn: "TI SN74AXC8T245PWR", x: 140.0, y: 62.0, size: [5.0, 6.5], height: 1.2, side: bottom, rot: 0}
   - {ref: U_I2CEXP, desc: "J_EXP I2C translator (LSF0102, I2C only)", mpn: "TI LSF0102DCUR", x: 140.0, y: 70.0, size: [3.1, 4.0], height: 1.0, side: bottom, rot: 0}

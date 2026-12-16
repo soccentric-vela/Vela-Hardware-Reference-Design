@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "dde736cd-5141-403a-bfe7-6416964532fc")
+		(uuid "82a91771-7f36-43b7-bfa9-c1c3127f02eb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "J_GNSS"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "e420dc74-dc9b-4667-af08-f1e156ec8b6a")
+		(uuid "f47f9dff-6069-4fa9-87b2-9d5e2e8fa1c4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "51fc5bf7-61e2-413f-8ead-977fd1eb17b8")
+		(uuid "ca03e6bb-1c1a-411d-a485-2f08a15e16ce")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d8851704-f9e6-427b-833f-53fca5af0b9a")
+		(uuid "768712cc-39b6-4166-9e77-81be64b423e2")
 		(effects
 			(font
 				(size 1.27 1.27)

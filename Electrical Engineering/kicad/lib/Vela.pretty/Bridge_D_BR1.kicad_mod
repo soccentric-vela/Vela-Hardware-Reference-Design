@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "1cf16dab-1502-4c5e-bdd7-5b5ebefe47ea")
+		(uuid "0a26ebc4-477e-490a-bf26-63ae228f3374")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "Bridge_D_BR1"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "b769df26-7526-4e00-bbf0-4ac8787cb453")
+		(uuid "cb8384c6-aee8-42de-a4d6-9b6f248139c0")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e2741316-42df-41bc-b8c2-83c27ab3186a")
+		(uuid "3a7017ea-7f1f-4012-b102-d653547f47a2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1775e3a6-4a39-45d7-b62e-575a86315d58")
+		(uuid "1ee1e4f6-9261-42ea-8e08-aa173ab57e80")
 		(effects
 			(font
 				(size 1.27 1.27)

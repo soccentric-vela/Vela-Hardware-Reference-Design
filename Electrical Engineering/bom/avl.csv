@@ -10,6 +10,10 @@ GRM155R71C104KA88D,Murata,,"10uF 16V decoupling,10uF 50V decoupling"
 GRM31CR61C226KE15L,Murata,,22uF 16V decoupling
 6TPF330M9L,Murata,,"5G bulk polymer 330 uF,5G second bulk 330 uF"
 GRM1555C1H220JA01D,Murata,,22pF 50V decoupling
+GRM31CR71E106KA12L,Murata,,"U_5V local decoupling on +12V (10uF 25V),U_NVME local decoupling on +12V (10uF 25V),U_VBAT local decoupling on +12V (10uF 25V)"
+GRM188R61H475KE15D,Murata,,"J_USBC local decoupling on VBUS_C (4.7uF 35V),U_1V2 local decoupling on +3V3 (4.7uF 35V),U_1V8 local decoupling on +3V3 (4.7uF 35V),U_PSWC local decoupling on +3V3 (4.7uF 35V)"
+GRM155R71H104KE14D,Murata,,"U_EF local decoupling on VSYS_OR (100nF 50V),U_OR1 local decoupling on VSYS_OR (100nF 50V),U_OR2 local decoupling on VSYS_OR (100nF 50V)"
+GRM32ER72A475KA35,Murata,,U_12V local decoupling on VSYS (4.7uF 100V)
 SMBJ36A,Littelfuse,,36 V bidirectional TVS
 GBU4M,Diodes Inc,,PoE data-pair bridge
 SMAJ58A,Littelfuse,,PoE input TVS
@@ -19,6 +23,8 @@ TPD4EUSB30DQAR,Texas Instruments,,USB3 SS ESD array 1
 TPD4E05U06DQAR,Texas Instruments,,USB2/CC ESD array 1
 PESD5V0S1UL,Nexperia,,FPD0 coax ESD
 ESD0P2RF-02LRH,Infineon,,RF ESD on GNSS antenna
+SMBJ20A,Littelfuse,,20 V PD VBUS TVS
+SMBJ5.0A,Littelfuse,,5 V USB-C VBUS TVS
 0451008.MRL,Littelfuse,,8 A fast input fuse
 BLM15PX121SN1,Murata,,microSD VDD ferrite
 PEM-SO-M3-5,PEM,,Plated M3 mounting hole H1
@@ -69,6 +75,7 @@ RC0402FR-0747KL,Yageo,,47k 1% resistor
 RC0402FR-0733KL,Yageo,,33k 1% resistor
 RC0402FR-077K68L,Yageo,,7.68k 1% resistor
 RC1206JR-07120RL,Vishay,,CAN 120 ohm termination 0.5 W
+RC0402FR-075K1L,Yageo,,USB-C Rd (UFP) 5.1 k
 PTS645VL58-2 LFS,C&K,,R/A tactile switch PHONE_ON_N
 750318722,Wurth Elektronik,,"PoE forward transformer 12 V/4 A, 1500 V"
 TestPoint,SoCcentric,,Test point +12V

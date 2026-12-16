@@ -1,8 +1,8 @@
-# Vela-Hardware-Reference-Design (rev-A)
+# Vela-Hardware-Reference-Design
 
-Generated output. Do not edit by hand; regenerate from the SoCcentric generator.
+Vela rev-A: TurboX C6490 (QCS6490) AI video hub carrier and enclosure.
 
-- `Electrical Engineering/` KiCad project, fabrication files, BOM, assembly, reports, manufacturing zip
-- `Mechanical Engineering/` FreeCAD model, STEP/STL, drawings, labels, fit check, enclosure zip
+![Vela PCB, 3D view](Electrical%20Engineering/images/Vela-pcb.png)
 
-`interface.yaml` is the shared EE/ME contract; both copies are identical.
+- [Electrical Engineering](Electrical%20Engineering/)
+- [Mechanical Engineering](Mechanical%20Engineering/)

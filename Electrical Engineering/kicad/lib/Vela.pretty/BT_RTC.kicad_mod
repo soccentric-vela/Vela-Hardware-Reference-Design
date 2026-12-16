@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "9731aa6c-7309-4093-9cde-72863f1d74a2")
+		(uuid "3c14863d-e9c1-4d77-bef9-68c0ad4fdcd5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "BT_RTC"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f165e9d6-834c-4d8b-a0e3-22344e0523bc")
+		(uuid "33b9fdd6-3122-4c3c-8f08-e74da18e6216")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e23c9e16-99f4-4038-a3fe-46472ea67aa6")
+		(uuid "4b775ccc-9e36-418b-b5c7-c43ed573a81c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "aeafea29-bd32-4fa9-9603-4a1808dda09d")
+		(uuid "b24b0445-084e-4bb6-8db4-d310a8a59786")
 		(effects
 			(font
 				(size 1.27 1.27)
